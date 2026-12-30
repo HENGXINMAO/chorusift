@@ -1,0 +1,26 @@
+{
+  "tag": "guide-en",
+  "pages": [
+    {
+      "url": "https://docs.example.com/api",
+      "markdown": "# API\n[Support](/support)\n## Requests\nRate limit: 120 per minute.\n## Errors\nRetry with backoff.\n© Field Notes 2026"
+    },
+    {
+      "url": "https://docs.example.com/billing",
+      "markdown": "# Billing\n[Support](/support)\n## Starter\n$16 per seat.\nCancel anytime.\n© Field Notes 2026"
+    },
+    {
+      "url": "https://docs.example.com/export",
+      "markdown": "# Export\n[Support](/support)\nChoose CSV or JSON.\n© Field Notes 2026"
+    },
+    {
+      "url": "https://docs.example.com/regions",
+      "markdown": "# Regions\nNow available in Helsinki."
+    },
+    {
+      "url": "https://docs.example.com/status",
+      "markdown": "# System status\nAll systems operational."
+    }
+  ],
+  "removed": ["https://docs.example.com/legacy"]
+}

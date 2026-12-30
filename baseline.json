@@ -1,0 +1,29 @@
+{
+  "tag": "guide-en",
+  "pages": [
+    {
+      "url": "https://docs.example.com/api",
+      "markdown": "# API\n[Help](/help)\n## Requests\nRate limit: 60 per minute.\n## Errors\nRetry with backoff.\n© Field Notes 2025"
+    },
+    {
+      "url": "https://docs.example.com/billing",
+      "markdown": "# Billing\n[Help](/help)\n## Starter\n$12 per seat.\nCancel anytime.\n© Field Notes 2025"
+    },
+    {
+      "url": "https://docs.example.com/export",
+      "markdown": "# Export\n[Help](/help)\nChoose CSV or JSON.\n© Field Notes 2025"
+    },
+    {
+      "url": "https://docs.example.com/legacy",
+      "markdown": "# Legacy client\nUse the v1 endpoint."
+    },
+    {
+      "url": "https://docs.example.com/manual",
+      "markdown": "# Offline guide\nKeep this copy."
+    },
+    {
+      "url": "https://docs.example.com/status",
+      "markdown": "# System status\nAll systems operational."
+    }
+  ]
+}

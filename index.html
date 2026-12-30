@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Chorusift · Change reader</title>
+    <link rel="stylesheet" href="reader.css" />
+  </head>
+  <body>
+    <header>
+      <div class="shell top">
+        <div class="brand">
+          <svg
+            width="48"
+            height="38"
+            viewBox="0 0 48 38"
+            aria-hidden="true"
+            stroke="currentColor"
+            fill="none"
+            stroke-width="3.4"
+            stroke-linecap="round"
+          >
+            <path
+              d="M3 14v10m7-15v20M17 4v30M24 9v20m7-15v10m7-15v20m7-15v10"
+            /></svg
+          >Chorusift
+        </div>
+        <div class="tools">
+          <button id="example">Example</button
+          ><button id="open" aria-expanded="false" aria-controls="inputs">
+            Load snapshots</button
+          ><button class="solid" id="save">Export report ↓</button>
+        </div>
+      </div>
+    </header>
+    <main class="shell">
+      <section id="inputs" hidden>
+        <form id="load">
+          <label
+            >Baseline JSON<input required id="old" type="file" accept=".json"
+          /></label>
+          <label
+            >Capture JSON<input required id="recent" type="file" accept=".json"
+          /></label>
+          <label class="check"
+            ><input id="crawl" type="checkbox" /> Firecrawl export</label
+          >
+          <button class="solid">Compare</button>
+        </form>
+        <p>
+          Files stay in this tab. Use the documented snapshot shape or a
+          complete Firecrawl response as the capture.
+        </p>
+        <p role="alert" id="error"></p>
+      </section>
+      <section class="hero">
+        <div>
+          <div class="small purple" id="scope"></div>
+          <h1 id="headline"></h1>
+          <p id="detail"></p>
+        </div>
+        <div id="braid" aria-hidden="true"></div>
+      </section>
+      <div class="desk">
+        <aside>
+          <div class="kicker">
+            <h2>Pages</h2>
+            <span id="pagesCount"></span>
+          </div>
+          <nav id="pages" aria-label="Filter by page"></nav>
+          <div class="retained" id="retained"></div>
+          <button id="next">Save next baseline ↓</button>
+        </aside>
+        <section class="stream">
+          <div
+            class="filters"
+            role="group"
+            aria-label="Filter by edit frequency"
+          >
+            <button data-mode="all">All edits</button>
+            <button data-mode="shared">Shared</button>
+            <button data-mode="single">One page</button>
+          </div>
+          <p id="status" role="status"></p>
+          <div id="cards"></div>
+        </section>
+      </div>
+      <footer>
+        CHORUSIFT &nbsp; / &nbsp; Rust + WebAssembly &nbsp; · &nbsp; Exact line
+        comparison &nbsp; · &nbsp; Offline
+      </footer>
+    </main>
+    <script src="diff-wasm.js"></script>
+    <script src="engine.js"></script>
+    <script src="example.js"></script>
+    <script src="reader.js"></script>
+  </body>
+</html>
